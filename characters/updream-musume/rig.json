@@ -27,28 +27,6 @@
   "canvasHeight": 1344,
   "parts": [
     {
-      "id": "background",
-      "name": "Background",
-      "nameZh": "背景",
-      "group": "bg",
-      "zIndex": 0,
-      "pivot": [
-        378.0,
-        672.0
-      ],
-      "meshCols": 8,
-      "meshRows": 8,
-      "src": "parts/background.png",
-      "bounds": {
-        "x": 0,
-        "y": 0,
-        "w": 756,
-        "h": 1344
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "body_inner",
       "name": "Body Inner",
       "nameZh": "身体",
@@ -206,7 +184,7 @@
       "id": "eye_R",
       "name": "Eye R",
       "nameZh": "右眼",
-      "group": "eye",
+      "group": "face",
       "zIndex": 6,
       "pivot": [
         414.0,
@@ -228,7 +206,7 @@
       "id": "eye_L",
       "name": "Eye L",
       "nameZh": "左眼",
-      "group": "eye",
+      "group": "face",
       "zIndex": 6,
       "pivot": [
         413.5,
@@ -294,7 +272,7 @@
       "id": "headwear",
       "name": "Headwear",
       "nameZh": "头饰",
-      "group": "hair",
+      "group": "head",
       "zIndex": 7,
       "pivot": [
         354.0,
