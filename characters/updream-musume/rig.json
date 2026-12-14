@@ -96,7 +96,7 @@
       "id": "face_base",
       "name": "Face Base",
       "nameZh": "脸底",
-      "group": "face",
+      "group": "head",
       "zIndex": 4,
       "pivot": [
         437.5,
