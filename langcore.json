@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "Updream 娘 Live2D 包",
+    "en": "Updream Musume Live2D Pack"
+  },
+  "description": "Updream 娘 13 层 Live2D 起步包",
+  "author": "Updream",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "updream-musume",
+      "pack": "characters/updream-musume/pack.json"
+    }
+  ]
+}

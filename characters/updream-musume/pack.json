@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "updream-musume",
+  "order": 100,
+  "accent": "#7C5CFF",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/face_base.png",
+      "parts/bangs.png"
+    ],
+    "badgeStyle": "icon"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.2,
+      "offsetY": 11
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "Updream 娘",
+      "studioTitle": "Updream 娘 Studio",
+      "tagline": "13 层 Live2D 起步包（b-3 轻量拆件）",
+      "featureHint": "Updream 插件宣传角色，13 层轻量 Live2D",
+      "keywords": "updream 娘 插件 桌面 桌宠"
+    },
+    "en": {
+      "name": "Updream Musume",
+      "studioTitle": "Updream Musume Studio",
+      "tagline": "13-layer Live2D starter pack (b-3 light split)",
+      "featureHint": "Updream plugin mascot, 13-layer light Live2D",
+      "keywords": "updream mascot plugin desktop"
+    }
+  }
+}

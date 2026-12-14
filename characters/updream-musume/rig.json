@@ -1,0 +1,316 @@
+{
+  "schema": 2,
+  "modelName": "updream-musume-nb3-light",
+  "version": "1.0.0",
+  "headPivot": [
+    378.0,
+    349.4
+  ],
+  "neckPivot": [
+    378.0,
+    537.6
+  ],
+  "eyeLCenter": [
+    317.5,
+    349.4
+  ],
+  "eyeRCenter": [
+    438.5,
+    349.4
+  ],
+  "mouthCenter": [
+    378.0,
+    430.1
+  ],
+  "bust": false,
+  "canvasWidth": 756,
+  "canvasHeight": 1344,
+  "parts": [
+    {
+      "id": "background",
+      "name": "Background",
+      "nameZh": "背景",
+      "group": "bg",
+      "zIndex": 0,
+      "pivot": [
+        378.0,
+        672.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "parts/background.png",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 756,
+        "h": 1344
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body Inner",
+      "nameZh": "身体",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        386.5,
+        795.0
+      ],
+      "meshCols": 16,
+      "meshRows": 18,
+      "src": "parts/body_inner.png",
+      "bounds": {
+        "x": 149,
+        "y": 264,
+        "w": 475,
+        "h": 1062
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 2,
+      "pivot": [
+        387.5,
+        425.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "parts/back_hair.png",
+      "bounds": {
+        "x": 78,
+        "y": 71,
+        "w": 619,
+        "h": 708
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arms",
+      "name": "Arms",
+      "nameZh": "双臂",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        381.5,
+        467.5
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "parts/arms.png",
+      "bounds": {
+        "x": 139,
+        "y": 222,
+        "w": 485,
+        "h": 491
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸底",
+      "group": "face",
+      "zIndex": 4,
+      "pivot": [
+        370.5,
+        208.5
+      ],
+      "meshCols": 16,
+      "meshRows": 16,
+      "src": "parts/face_base.png",
+      "bounds": {
+        "x": 297,
+        "y": 126,
+        "w": 147,
+        "h": 165
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bangs",
+      "name": "Bangs",
+      "nameZh": "刘海",
+      "group": "hair",
+      "zIndex": 5,
+      "pivot": [
+        379.5,
+        211.0
+      ],
+      "meshCols": 16,
+      "meshRows": 10,
+      "src": "parts/bangs.png",
+      "bounds": {
+        "x": 238,
+        "y": 25,
+        "w": 283,
+        "h": 372
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "side_R",
+      "name": "Side R",
+      "nameZh": "右侧发",
+      "group": "hair",
+      "zIndex": 5,
+      "pivot": [
+        225.0,
+        414.5
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "parts/side_R.png",
+      "bounds": {
+        "x": 77,
+        "y": 83,
+        "w": 296,
+        "h": 663
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "side_L",
+      "name": "Side L",
+      "nameZh": "左侧发",
+      "group": "hair",
+      "zIndex": 5,
+      "pivot": [
+        535.5,
+        414.5
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "parts/side_L.png",
+      "bounds": {
+        "x": 373,
+        "y": 71,
+        "w": 325,
+        "h": 687
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R",
+      "name": "Eye R",
+      "nameZh": "右眼",
+      "group": "eye",
+      "zIndex": 6,
+      "pivot": [
+        414.0,
+        206.5
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "parts/eye_R.png",
+      "bounds": {
+        "x": 384,
+        "y": 180,
+        "w": 60,
+        "h": 53
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L",
+      "name": "Eye L",
+      "nameZh": "左眼",
+      "group": "eye",
+      "zIndex": 6,
+      "pivot": [
+        413.5,
+        206.5
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "parts/eye_L.png",
+      "bounds": {
+        "x": 384,
+        "y": 180,
+        "w": 59,
+        "h": 53
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow",
+      "name": "Brow",
+      "nameZh": "眉毛",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        357.5,
+        191.5
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "parts/brow.png",
+      "bounds": {
+        "x": 309,
+        "y": 180,
+        "w": 97,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose_mouth",
+      "name": "Nose Mouth",
+      "nameZh": "鼻嘴",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        370.5,
+        254.5
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "parts/nose_mouth.png",
+      "bounds": {
+        "x": 365,
+        "y": 245,
+        "w": 11,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headwear",
+      "name": "Headwear",
+      "nameZh": "头饰",
+      "group": "hair",
+      "zIndex": 7,
+      "pivot": [
+        354.0,
+        136.5
+      ],
+      "meshCols": 10,
+      "meshRows": 8,
+      "src": "parts/headwear.png",
+      "bounds": {
+        "x": 239,
+        "y": 84,
+        "w": 230,
+        "h": 105
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
