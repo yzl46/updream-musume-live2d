@@ -99,17 +99,17 @@
       "group": "head",
       "zIndex": 4,
       "pivot": [
-        437.1,
-        295.1
+        566.0,
+        422.0
       ],
       "meshCols": 14,
       "meshRows": 14,
       "src": "parts/face_base.png",
       "bounds": {
-        "x": 294,
-        "y": 123,
-        "w": 287,
-        "h": 316
+        "x": 294.0,
+        "y": 122.0,
+        "w": 544,
+        "h": 600
       },
       "visible": true,
       "opacity": 1
