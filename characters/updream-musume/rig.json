@@ -102,8 +102,8 @@
         437.1,
         295.1
       ],
-      "meshCols": 16,
-      "meshRows": 16,
+      "meshCols": 24,
+      "meshRows": 26,
       "src": "parts/face_base.png",
       "bounds": {
         "x": 294,
@@ -190,8 +190,8 @@
         351.5,
         201.5
       ],
-      "meshCols": 12,
-      "meshRows": 10,
+      "meshCols": 10,
+      "meshRows": 8,
       "src": "parts/eye_R.png",
       "bounds": {
         "x": 312,
@@ -212,8 +212,8 @@
         423.5,
         201.5
       ],
-      "meshCols": 12,
-      "meshRows": 10,
+      "meshCols": 10,
+      "meshRows": 8,
       "src": "parts/eye_L.png",
       "bounds": {
         "x": 384,
