@@ -71,7 +71,7 @@
       "opacity": 1
     },
     {
-      "id": "arms",
+      "id": "arm_R",
       "name": "Arms",
       "nameZh": "双臂",
       "group": "body",
@@ -82,7 +82,7 @@
       ],
       "meshCols": 16,
       "meshRows": 12,
-      "src": "parts/arms.png",
+      "src": "parts/arm_R.png",
       "bounds": {
         "x": 139,
         "y": 222,
@@ -115,7 +115,7 @@
       "opacity": 1
     },
     {
-      "id": "bangs",
+      "id": "hair_bangs",
       "name": "Bangs",
       "nameZh": "刘海",
       "group": "hair",
@@ -126,7 +126,7 @@
       ],
       "meshCols": 16,
       "meshRows": 10,
-      "src": "parts/bangs.png",
+      "src": "parts/hair_bangs.png",
       "bounds": {
         "x": 238,
         "y": 25,
@@ -137,7 +137,7 @@
       "opacity": 1
     },
     {
-      "id": "side_R",
+      "id": "hair_side_R",
       "name": "Side R",
       "nameZh": "右侧发",
       "group": "hair",
@@ -148,7 +148,7 @@
       ],
       "meshCols": 12,
       "meshRows": 14,
-      "src": "parts/side_R.png",
+      "src": "parts/hair_side_R.png",
       "bounds": {
         "x": 78,
         "y": 84,
@@ -159,7 +159,7 @@
       "opacity": 1
     },
     {
-      "id": "side_L",
+      "id": "hair_side_L",
       "name": "Side L",
       "nameZh": "左侧发",
       "group": "hair",
@@ -170,7 +170,7 @@
       ],
       "meshCols": 12,
       "meshRows": 14,
-      "src": "parts/side_L.png",
+      "src": "parts/hair_side_L.png",
       "bounds": {
         "x": 343,
         "y": 70,
@@ -181,7 +181,7 @@
       "opacity": 1
     },
     {
-      "id": "eye_R",
+      "id": "eye_R_sclera",
       "name": "Eye R",
       "nameZh": "右眼",
       "group": "face",
@@ -192,7 +192,7 @@
       ],
       "meshCols": 10,
       "meshRows": 8,
-      "src": "parts/eye_R.png",
+      "src": "parts/eye_R_sclera.png",
       "bounds": {
         "x": 312,
         "y": 167,
@@ -203,7 +203,7 @@
       "opacity": 1
     },
     {
-      "id": "eye_L",
+      "id": "eye_L_sclera",
       "name": "Eye L",
       "nameZh": "左眼",
       "group": "face",
@@ -214,7 +214,7 @@
       ],
       "meshCols": 10,
       "meshRows": 8,
-      "src": "parts/eye_L.png",
+      "src": "parts/eye_L_sclera.png",
       "bounds": {
         "x": 384,
         "y": 167,
@@ -225,7 +225,7 @@
       "opacity": 1
     },
     {
-      "id": "brow",
+      "id": "brow_L",
       "name": "Brow",
       "nameZh": "眉毛",
       "group": "face",
@@ -236,7 +236,7 @@
       ],
       "meshCols": 10,
       "meshRows": 6,
-      "src": "parts/brow.png",
+      "src": "parts/brow_L.png",
       "bounds": {
         "x": 312,
         "y": 151,
@@ -247,7 +247,7 @@
       "opacity": 1
     },
     {
-      "id": "nose_mouth",
+      "id": "nose",
       "name": "Nose Mouth",
       "nameZh": "鼻嘴",
       "group": "face",
@@ -258,7 +258,7 @@
       ],
       "meshCols": 10,
       "meshRows": 6,
-      "src": "parts/nose_mouth.png",
+      "src": "parts/nose.png",
       "bounds": {
         "x": 354,
         "y": 204,
