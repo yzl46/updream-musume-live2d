@@ -102,8 +102,8 @@
         437.1,
         295.1
       ],
-      "meshCols": 24,
-      "meshRows": 26,
+      "meshCols": 14,
+      "meshRows": 14,
       "src": "parts/face_base.png",
       "bounds": {
         "x": 294,
