@@ -99,8 +99,8 @@
       "group": "head",
       "zIndex": 4,
       "pivot": [
-        566.0,
-        423.0
+        437.5,
+        281.0
       ],
       "meshCols": 14,
       "meshRows": 14,
@@ -108,8 +108,8 @@
       "bounds": {
         "x": 294,
         "y": 123,
-        "w": 544,
-        "h": 600
+        "w": 287,
+        "h": 316
       },
       "visible": true,
       "opacity": 1
